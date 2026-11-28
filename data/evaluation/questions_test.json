@@ -1,0 +1,122 @@
+[
+  {
+    "id": "t01",
+    "question": "Какой объем капитальных затрат Московской биржи был во втором квартале 2025 года?",
+    "category": "single_fact",
+    "answerable": true,
+    "expected_answer": "2,70 млрд рублей.",
+    "relevant_chunk_ids": [
+      "moex_q2_019"
+    ],
+    "alternative_evidence_chunk_ids": [],
+    "source_document_id": "moex_n93073"
+  },
+  {
+    "id": "t02",
+    "question": "Сколько средств привлекли «Цифровые привычки» через платформу MOEX Start во II квартале 2025 года?",
+    "category": "single_fact",
+    "answerable": true,
+    "expected_answer": "900 млн рублей.",
+    "relevant_chunk_ids": [
+      "moex_q2_003"
+    ],
+    "alternative_evidence_chunk_ids": [],
+    "source_document_id": "moex_n93073"
+  },
+  {
+    "id": "t03",
+    "question": "Какова была капитализация рынка акций на 30 сентября 2025 года?",
+    "category": "single_fact",
+    "answerable": true,
+    "expected_answer": "50,8 трлн рублей.",
+    "relevant_chunk_ids": [
+      "moex_q3_018"
+    ],
+    "alternative_evidence_chunk_ids": [],
+    "source_document_id": "moex_n95601"
+  },
+  {
+    "id": "t04",
+    "question": "Сколько сотрудников было у Московской биржи на конец второго квартала 2025 года?",
+    "category": "table",
+    "answerable": true,
+    "expected_answer": "3 522 человека.",
+    "relevant_chunk_ids": [
+      "moex_q2_012"
+    ],
+    "alternative_evidence_chunk_ids": [
+      "moex_q3_012"
+    ],
+    "source_document_id": "moex_n93073"
+  },
+  {
+    "id": "t05",
+    "question": "Каков объем торгов на рынке облигаций без учета однодневных облигаций в I квартале 2025 года?",
+    "category": "table",
+    "answerable": true,
+    "expected_answer": "7 751,7 млрд рублей.",
+    "relevant_chunk_ids": [
+      "moex_q1_014"
+    ],
+    "alternative_evidence_chunk_ids": [
+      "moex_q2_014"
+    ],
+    "source_document_id": "moex_n90387"
+  },
+  {
+    "id": "t06",
+    "question": "Сколько составили расходы на профессиональные услуги в III квартале 2025 года?",
+    "category": "table",
+    "answerable": true,
+    "expected_answer": "281,6 млн рублей.",
+    "relevant_chunk_ids": [
+      "moex_q3_009"
+    ],
+    "alternative_evidence_chunk_ids": [],
+    "source_document_id": "moex_n95601"
+  },
+  {
+    "id": "t07",
+    "question": "На сколько выросла базовая прибыль на акцию между II и III кварталами 2025 года?",
+    "category": "comparison",
+    "answerable": true,
+    "expected_answer": "На 1,00 рубля (7,60 − 6,60).",
+    "relevant_chunk_ids": [
+      "moex_q3_007"
+    ],
+    "alternative_evidence_chunk_ids": [],
+    "source_document_id": "moex_n95601"
+  },
+  {
+    "id": "t08",
+    "question": "На сколько изменились расходы на аренду и содержание офисных помещений между I и II кварталами 2025 года?",
+    "category": "comparison",
+    "answerable": true,
+    "expected_answer": "Выросли на 47,3 млн рублей (145,1 − 97,8).",
+    "relevant_chunk_ids": [
+      "moex_q2_010"
+    ],
+    "alternative_evidence_chunk_ids": [],
+    "source_document_id": "moex_n93073"
+  },
+  {
+    "id": "t09",
+    "question": "Какова была средняя заработная плата сотрудников Московской биржи за сентябрь 2025 года?",
+    "category": "unsupported",
+    "answerable": false,
+    "expected_answer": "В предоставленных источниках недостаточно информации для ответа.",
+    "relevant_chunk_ids": [],
+    "alternative_evidence_chunk_ids": [],
+    "source_document_id": null
+  },
+  {
+    "id": "t10",
+    "question": "Какова была капитализация рынка акций на 31 декабря 2025 года?",
+    "category": "unsupported",
+    "answerable": false,
+    "expected_answer": "В предоставленных источниках недостаточно информации для ответа.",
+    "relevant_chunk_ids": [],
+    "alternative_evidence_chunk_ids": [],
+    "source_document_id": null
+  }
+]

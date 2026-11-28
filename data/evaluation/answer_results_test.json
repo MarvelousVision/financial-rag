@@ -1,0 +1,194 @@
+[
+  {
+    "id": "t01",
+    "question": "Какой объем капитальных затрат Московской биржи был во втором квартале 2025 года?",
+    "category": "single_fact",
+    "answerable": true,
+    "expected_answer": "2,70 млрд рублей.",
+    "generated_answer": "Объем капитальных затрат Московской биржи во втором квартале 2025 года составил 2,70 млрд рублей [moex_q2_019].",
+    "retrieved_chunk_ids": [
+      "moex_q2_019",
+      "moex_q2_004",
+      "moex_q2_003",
+      "moex_q2_001",
+      "moex_q2_018"
+    ],
+    "cited_chunk_ids": [
+      "moex_q2_019"
+    ],
+    "latency_seconds": 2.29,
+    "status": "ok"
+  },
+  {
+    "id": "t02",
+    "question": "Сколько средств привлекли «Цифровые привычки» через платформу MOEX Start во II квартале 2025 года?",
+    "category": "single_fact",
+    "answerable": true,
+    "expected_answer": "900 млн рублей.",
+    "generated_answer": "Разработчик ИТ-решений «Цифровые привычки» привлек 900 млн рублей через pre-IPO-платформу MOEX Start во II квартале 2025 года [moex_q2_003].",
+    "retrieved_chunk_ids": [
+      "moex_q2_003",
+      "moex_q3_004",
+      "moex_q2_019",
+      "moex_q3_019",
+      "moex_q2_004"
+    ],
+    "cited_chunk_ids": [
+      "moex_q2_003"
+    ],
+    "latency_seconds": 1.52,
+    "status": "ok"
+  },
+  {
+    "id": "t03",
+    "question": "Какова была капитализация рынка акций на 30 сентября 2025 года?",
+    "category": "single_fact",
+    "answerable": true,
+    "expected_answer": "50,8 трлн рублей.",
+    "generated_answer": "Капитализация рынка акций на 30 сентября 2025 года составила 50,8 трлн рублей [moex_q3_018].",
+    "retrieved_chunk_ids": [
+      "moex_q3_018",
+      "moex_q2_018",
+      "moex_q1_018",
+      "moex_q2_004",
+      "moex_q2_003"
+    ],
+    "cited_chunk_ids": [
+      "moex_q3_018"
+    ],
+    "latency_seconds": 0.94,
+    "status": "ok"
+  },
+  {
+    "id": "t04",
+    "question": "Сколько сотрудников было у Московской биржи на конец второго квартала 2025 года?",
+    "category": "table",
+    "answerable": true,
+    "expected_answer": "3 522 человека.",
+    "generated_answer": "",
+    "retrieved_chunk_ids": [],
+    "cited_chunk_ids": [],
+    "latency_seconds": 9.88,
+    "status": "error: RateLimitError"
+  },
+  {
+    "id": "t05",
+    "question": "Каков объем торгов на рынке облигаций без учета однодневных облигаций в I квартале 2025 года?",
+    "category": "table",
+    "answerable": true,
+    "expected_answer": "7 751,7 млрд рублей.",
+    "generated_answer": "Объем торгов на рынке облигаций без учета однодневных облигаций в I квартале 2025 года составил 7 751,7 млрд рублей [moex_q1_014] [moex_q2_014].",
+    "retrieved_chunk_ids": [
+      "moex_q2_018",
+      "moex_q1_018",
+      "moex_q2_014",
+      "moex_q3_018",
+      "moex_q1_014"
+    ],
+    "cited_chunk_ids": [
+      "moex_q1_014",
+      "moex_q2_014"
+    ],
+    "latency_seconds": 9.68,
+    "status": "ok"
+  },
+  {
+    "id": "t06",
+    "question": "Сколько составили расходы на профессиональные услуги в III квартале 2025 года?",
+    "category": "table",
+    "answerable": true,
+    "expected_answer": "281,6 млн рублей.",
+    "generated_answer": "В предоставленных источниках недостаточно информации для ответа.\n\nВ источнике [moex_q3_013] приводится детализация операционных расходов за III квартал 2025 года, однако в тексте не указаны конкретные числовые значения (в млн рублей) для статьи «расходы на профессиональные услуги», а также не приведены данные об их динамике в данном периоде. Упоминание профессиональных услуг встречается только в контексте роста налогов (НДС) [moex_q3_013] и в данных за I квартал 2025 года, где указан рост на 111,5% [moex_q1_013], но без абсолютных величин.",
+    "retrieved_chunk_ids": [
+      "moex_q1_013",
+      "moex_q2_013",
+      "moex_q3_019",
+      "moex_q3_013",
+      "moex_q1_018"
+    ],
+    "cited_chunk_ids": [
+      "moex_q3_013",
+      "moex_q3_013",
+      "moex_q1_013"
+    ],
+    "latency_seconds": 18.64,
+    "status": "ok"
+  },
+  {
+    "id": "t07",
+    "question": "На сколько выросла базовая прибыль на акцию между II и III кварталами 2025 года?",
+    "category": "comparison",
+    "answerable": true,
+    "expected_answer": "На 1,00 рубля (7,60 − 6,60).",
+    "generated_answer": "В предоставленных источниках недостаточно информации для ответа.",
+    "retrieved_chunk_ids": [
+      "moex_q1_018",
+      "moex_q2_018",
+      "moex_q3_019",
+      "moex_q2_019",
+      "moex_q3_018"
+    ],
+    "cited_chunk_ids": [],
+    "latency_seconds": 23.19,
+    "status": "ok"
+  },
+  {
+    "id": "t08",
+    "question": "На сколько изменились расходы на аренду и содержание офисных помещений между I и II кварталами 2025 года?",
+    "category": "comparison",
+    "answerable": true,
+    "expected_answer": "Выросли на 47,3 млн рублей (145,1 − 97,8).",
+    "generated_answer": "Расходы на аренду и содержание офисных помещений увеличились на 47,3 млн рублей.\n\n**Расчет:**\n*   Расходы во II квартале 2025 года: 145,1 млн рублей [moex_q2_010].\n*   Расходы в I квартале 2025 года: 97,8 млн рублей [moex_q1_010].\n*   Изменение: 145,1 − 97,8 = 47,3 млн рублей.\n\n**Источники:**\n[moex_q2_010], [moex_q1_010]",
+    "retrieved_chunk_ids": [
+      "moex_q3_010",
+      "moex_q1_010",
+      "moex_q2_013",
+      "moex_q2_010",
+      "moex_q1_013"
+    ],
+    "cited_chunk_ids": [
+      "moex_q2_010",
+      "moex_q1_010",
+      "moex_q2_010",
+      "moex_q1_010"
+    ],
+    "latency_seconds": 16.36,
+    "status": "ok"
+  },
+  {
+    "id": "t09",
+    "question": "Какова была средняя заработная плата сотрудников Московской биржи за сентябрь 2025 года?",
+    "category": "unsupported",
+    "answerable": false,
+    "expected_answer": "В предоставленных источниках недостаточно информации для ответа.",
+    "generated_answer": "В предоставленных источниках недостаточно информации для ответа.",
+    "retrieved_chunk_ids": [
+      "moex_q2_004",
+      "moex_q1_004",
+      "moex_q2_019",
+      "moex_q3_018",
+      "moex_q2_003"
+    ],
+    "cited_chunk_ids": [],
+    "latency_seconds": 18.38,
+    "status": "ok"
+  },
+  {
+    "id": "t10",
+    "question": "Какова была капитализация рынка акций на 31 декабря 2025 года?",
+    "category": "unsupported",
+    "answerable": false,
+    "expected_answer": "В предоставленных источниках недостаточно информации для ответа.",
+    "generated_answer": "В предоставленных источниках недостаточно информации для ответа.",
+    "retrieved_chunk_ids": [
+      "moex_q1_018",
+      "moex_q3_018",
+      "moex_q2_018",
+      "moex_q2_004",
+      "moex_q2_019"
+    ],
+    "cited_chunk_ids": [],
+    "latency_seconds": 23.34,
+    "status": "ok"
+  }
+]

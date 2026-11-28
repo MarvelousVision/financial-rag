@@ -1,0 +1,10 @@
+numpy
+requests
+beautifulsoup4
+sentence-transformers
+torch
+rank-bm25
+pymorphy3
+pymorphy3-dicts-ru
+python-dotenv
+groq

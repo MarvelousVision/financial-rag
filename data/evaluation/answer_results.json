@@ -1,0 +1,411 @@
+[
+  {
+    "id": "q01",
+    "question": "Какие были расходы на рекламу и маркетинг в Q1 2025?",
+    "category": "table",
+    "answerable": true,
+    "expected_answer": "1 987,5 млн рублей",
+    "generated_answer": "Расходы на рекламу и маркетинг в I квартале 2025 года составили 1 987,5 млн рублей [moex_q1_009] [moex_q1_006] [moex_q2_009].",
+    "retrieved_chunk_ids": [
+      "moex_q2_009",
+      "moex_q2_013",
+      "moex_q1_009",
+      "moex_q1_013",
+      "moex_q1_006"
+    ],
+    "cited_chunk_ids": [
+      "moex_q1_009",
+      "moex_q1_006",
+      "moex_q2_009"
+    ],
+    "latency_seconds": 2.5,
+    "status": "ok"
+  },
+  {
+    "id": "q02",
+    "question": "Какие налоги были уплачены именно за аренду помещений в Q1 2025?",
+    "category": "unsupported",
+    "answerable": false,
+    "expected_answer": "В предоставленных документах эта сумма отдельно не указана.",
+    "generated_answer": "В предоставленных источниках недостаточно информации для ответа.\n\nВ источниках указаны общие статьи расходов «Аренда и содержание офисных помещений» (97,8 млн рублей в Q1 2025 [moex_q1_010], [moex_q2_010]), однако конкретная сумма налогов, уплаченных именно за аренду помещений, в таблицах и текстах не выделена. В тексте упоминается рост налогов в Q2 2025 в связи с НДС в сфере маркетинга, ИТ-обслуживания и консультационных услуг [moex_q2_013], но данные о налогах на аренду за Q1 2025 отсутствуют.",
+    "retrieved_chunk_ids": [
+      "moex_q2_013",
+      "moex_q1_010",
+      "moex_q2_010",
+      "moex_q1_019",
+      "moex_q1_013"
+    ],
+    "cited_chunk_ids": [
+      "moex_q1_010",
+      "moex_q2_010",
+      "moex_q2_013"
+    ],
+    "latency_seconds": 1.01,
+    "status": "ok"
+  },
+  {
+    "id": "q03",
+    "question": "На сколько отличались расходы на персонал в Q2 2024 и Q2 2025?",
+    "category": "comparison",
+    "answerable": true,
+    "expected_answer": "В Q2 2025 расходы были ниже на 2 157,2 млн рублей (7 653,4 − 5 496,2).",
+    "generated_answer": "Расходы на персонал во втором квартале 2025 года составили 5 496,2 млн рублей, а во втором квартале 2024 года — 7 653,4 млн рублей [moex_q2_005].\n\nРазница между этими периодами составляет:\n7 653,4 − 5 496,2 = 2 157,2 млн рублей [moex_q2_005].\n\nТаким образом, расходы на персонал в Q2 2025 были ниже, чем в Q2 2024, на 2 157,2 млн рублей [moex_q2_005].",
+    "retrieved_chunk_ids": [
+      "moex_q2_013",
+      "moex_q3_013",
+      "moex_q2_005",
+      "moex_q1_013",
+      "moex_q2_012"
+    ],
+    "cited_chunk_ids": [
+      "moex_q2_005",
+      "moex_q2_005",
+      "moex_q2_005"
+    ],
+    "latency_seconds": 1.03,
+    "status": "ok"
+  },
+  {
+    "id": "q04",
+    "question": "Какие комиссионные доходы получила Московская биржа в Q1 2025?",
+    "category": "single_fact",
+    "answerable": true,
+    "expected_answer": "18,5 млрд рублей (округлённое значение в тексте).",
+    "generated_answer": "Комиссионные доходы Московской биржи в первом квартале 2025 года составили 18,5 млрд рублей [moex_q1_002].",
+    "retrieved_chunk_ids": [
+      "moex_q1_019",
+      "moex_q1_001",
+      "moex_q1_004",
+      "moex_q1_002",
+      "moex_q2_004"
+    ],
+    "cited_chunk_ids": [
+      "moex_q1_002"
+    ],
+    "latency_seconds": 3.27,
+    "status": "ok"
+  },
+  {
+    "id": "q05",
+    "question": "Какой размер дивидендов на акцию рекомендовал наблюдательный совет согласно отчету Q1 2025?",
+    "category": "single_fact",
+    "answerable": true,
+    "expected_answer": "26,11 рубля на акцию.",
+    "generated_answer": "Наблюдательный совет Биржи рекомендовал выплатить дивиденды в размере 26,11 рубля на одну акцию [moex_q1_004].",
+    "retrieved_chunk_ids": [
+      "moex_q1_004",
+      "moex_q1_019",
+      "moex_q1_003",
+      "moex_q1_018",
+      "moex_q1_007"
+    ],
+    "cited_chunk_ids": [
+      "moex_q1_004"
+    ],
+    "latency_seconds": 19.31,
+    "status": "ok"
+  },
+  {
+    "id": "q06",
+    "question": "Каков общий объём выплаченных дивидендов за 2024 год согласно отчёту Q2 2025?",
+    "category": "single_fact",
+    "answerable": true,
+    "expected_answer": "59,4 млрд рублей.",
+    "generated_answer": "Согласно отчёту за II квартал 2025 года, общий объём выплаченных дивидендов за 2024 год составил 59,4 млрд рублей [moex_q2_004].",
+    "retrieved_chunk_ids": [
+      "moex_q2_008",
+      "moex_q2_004",
+      "moex_q1_008",
+      "moex_q2_013",
+      "moex_q1_010"
+    ],
+    "cited_chunk_ids": [
+      "moex_q2_004"
+    ],
+    "latency_seconds": 14.01,
+    "status": "ok"
+  },
+  {
+    "id": "q07",
+    "question": "Какой чистый процентный доход был в Q2 2025?",
+    "category": "single_fact",
+    "answerable": true,
+    "expected_answer": "14,3 млрд рублей (округлённо).",
+    "generated_answer": "Чистый процентный доход во II квартале 2025 года составил 14 257,0 млн рублей (или 14,3 млрд рублей) [moex_q2_017] [moex_q2_002] [moex_q2_005].",
+    "retrieved_chunk_ids": [
+      "moex_q2_017",
+      "moex_q2_002",
+      "moex_q3_017",
+      "moex_q2_005",
+      "moex_q3_005"
+    ],
+    "cited_chunk_ids": [
+      "moex_q2_017",
+      "moex_q2_002",
+      "moex_q2_005"
+    ],
+    "latency_seconds": 14.76,
+    "status": "ok"
+  },
+  {
+    "id": "q08",
+    "question": "Какую чистую прибыль получила Московская биржа в Q3 2025?",
+    "category": "single_fact",
+    "answerable": true,
+    "expected_answer": "17,3 млрд рублей (округлённо).",
+    "generated_answer": "Чистая прибыль Московской биржи в третьем квартале 2025 года составила 17,3 млрд рублей [moex_q3_002].",
+    "retrieved_chunk_ids": [
+      "moex_q3_001",
+      "moex_q3_003",
+      "moex_q3_002",
+      "moex_q2_004",
+      "moex_q2_019"
+    ],
+    "cited_chunk_ids": [
+      "moex_q3_002"
+    ],
+    "latency_seconds": 13.26,
+    "status": "ok"
+  },
+  {
+    "id": "q09",
+    "question": "Насколько снизили комиссию за сделки с паями паевых инвестиционных фондов в Q3 2025?",
+    "category": "single_fact",
+    "answerable": true,
+    "expected_answer": "На одну треть.",
+    "generated_answer": "В третьем квартале 2025 года комиссия за сделки с паями паевых инвестиционных фондов была снижена на треть [moex_q3_003].",
+    "retrieved_chunk_ids": [
+      "moex_q3_018",
+      "moex_q3_019",
+      "moex_q3_003",
+      "moex_q3_013",
+      "moex_q1_018"
+    ],
+    "cited_chunk_ids": [
+      "moex_q3_003"
+    ],
+    "latency_seconds": 20.11,
+    "status": "ok"
+  },
+  {
+    "id": "q10",
+    "question": "Сколько индексов начала рассчитывать и публиковать биржа в Q3 2025?",
+    "category": "single_fact",
+    "answerable": true,
+    "expected_answer": "47 индексов.",
+    "generated_answer": "В третьем квартале 2025 года биржа начала расчет и публикацию 47 индексов [moex_q3_003].",
+    "retrieved_chunk_ids": [
+      "moex_q3_003",
+      "moex_q3_004",
+      "moex_q3_001",
+      "moex_q3_019",
+      "moex_q2_003"
+    ],
+    "cited_chunk_ids": [
+      "moex_q3_003"
+    ],
+    "latency_seconds": 13.62,
+    "status": "ok"
+  },
+  {
+    "id": "q11",
+    "question": "Каковы операционные расходы Московской биржи в Q1 2025 по финансовой таблице?",
+    "category": "table",
+    "answerable": true,
+    "expected_answer": "12 868,4 млн рублей.",
+    "generated_answer": "В предоставленных источниках недостаточно информации для ответа.",
+    "retrieved_chunk_ids": [
+      "moex_q1_001",
+      "moex_q1_019",
+      "moex_q1_004",
+      "moex_q2_019",
+      "moex_q2_004"
+    ],
+    "cited_chunk_ids": [],
+    "latency_seconds": 16.1,
+    "status": "ok"
+  },
+  {
+    "id": "q12",
+    "question": "Какова базовая прибыль на акцию в Q1 2025?",
+    "category": "single_fact",
+    "answerable": true,
+    "expected_answer": "5,72 рубля.",
+    "generated_answer": "Базовая прибыль на акцию в Q1 2025 составила 5,72 рубля [moex_q1_007]. Это значение подтверждается данными из отчета за Q2 2025, где в столбце сравнения за I кв. 2025 также указано 5,72 [moex_q2_007].",
+    "retrieved_chunk_ids": [
+      "moex_q1_007",
+      "moex_q2_007",
+      "moex_q1_002",
+      "moex_q1_019",
+      "moex_q1_004"
+    ],
+    "cited_chunk_ids": [
+      "moex_q1_007",
+      "moex_q2_007"
+    ],
+    "latency_seconds": 16.21,
+    "status": "ok"
+  },
+  {
+    "id": "q13",
+    "question": "Каковы комиссионные доходы Московской биржи в Q2 2025 по финансовой таблице?",
+    "category": "table",
+    "answerable": true,
+    "expected_answer": "17 847,5 млн рублей.",
+    "generated_answer": "Комиссионные доходы Московской биржи во втором квартале 2025 года составили 2 371,0 млн рублей [moex_q2_016].\n\nДанные подтверждаются в таблице ключевых показателей биржевых рынков за Q2 2025 [moex_q2_016] и в таблице за Q3 2025, где также указаны данные за II кв. 2025 [moex_q3_016].",
+    "retrieved_chunk_ids": [
+      "moex_q2_019",
+      "moex_q2_001",
+      "moex_q2_004",
+      "moex_q3_016",
+      "moex_q2_016"
+    ],
+    "cited_chunk_ids": [
+      "moex_q2_016",
+      "moex_q2_016",
+      "moex_q3_016"
+    ],
+    "latency_seconds": 15.94,
+    "status": "ok"
+  },
+  {
+    "id": "q14",
+    "question": "Сколько составили расходы на рекламу и маркетинг в Q3 2025?",
+    "category": "table",
+    "answerable": true,
+    "expected_answer": "2 907,9 млн рублей.",
+    "generated_answer": "Расходы на рекламу и маркетинг в Q3 2025 составили 2 907,9 млн рублей [moex_q3_009] [moex_q3_006].",
+    "retrieved_chunk_ids": [
+      "moex_q3_013",
+      "moex_q3_009",
+      "moex_q3_006",
+      "moex_q3_002",
+      "moex_q2_009"
+    ],
+    "cited_chunk_ids": [
+      "moex_q3_009",
+      "moex_q3_006"
+    ],
+    "latency_seconds": 15.82,
+    "status": "ok"
+  },
+  {
+    "id": "q15",
+    "question": "Какова скорректированная EBITDA в Q3 2025?",
+    "category": "table",
+    "answerable": true,
+    "expected_answer": "24 272,2 млн рублей.",
+    "generated_answer": "Скорректированная EBITDA в Q3 2025 составила 24 272,2 млн рублей [moex_q3_008].",
+    "retrieved_chunk_ids": [
+      "moex_q3_008",
+      "moex_q3_001",
+      "moex_q3_007",
+      "moex_q3_013",
+      "moex_q3_019"
+    ],
+    "cited_chunk_ids": [
+      "moex_q3_008"
+    ],
+    "latency_seconds": 15.77,
+    "status": "ok"
+  },
+  {
+    "id": "q16",
+    "question": "На сколько изменились операционные расходы между Q1 и Q2 2025?",
+    "category": "comparison",
+    "answerable": true,
+    "expected_answer": "Снизились на 667,7 млн рублей (12 868,4 − 12 200,7).",
+    "generated_answer": "Операционные расходы снизились на 667,7 млн рублей (с 12 868,4 млн рублей в Q1 2025 до 12 200,7 млн рублей в Q2 2025) [moex_q2_012].\n\nВычисление: 12 200,7 − 12 868,4 = −667,7 млн рублей [moex_q2_012].",
+    "retrieved_chunk_ids": [
+      "moex_q3_013",
+      "moex_q2_013",
+      "moex_q1_013",
+      "moex_q2_019",
+      "moex_q2_012"
+    ],
+    "cited_chunk_ids": [
+      "moex_q2_012",
+      "moex_q2_012"
+    ],
+    "latency_seconds": 15.09,
+    "status": "ok"
+  },
+  {
+    "id": "q17",
+    "question": "На сколько выросла чистая прибыль между Q2 и Q3 2025?",
+    "category": "comparison",
+    "answerable": true,
+    "expected_answer": "Выросла на 2 196,7 млн рублей (17 252,9 − 15 056,2).",
+    "generated_answer": "Чистая прибыль выросла на 2 196,7 млн рублей (с 15 056,2 млн рублей во II квартале 2025 года до 17 252,9 млн рублей в III квартале 2025 года) [moex_q3_007].\n\nФормула расчета: 17 252,9 - 15 056,2 = 2 196,7 [moex_q3_007].",
+    "retrieved_chunk_ids": [
+      "moex_q3_002",
+      "moex_q3_019",
+      "moex_q3_007",
+      "moex_q3_006",
+      "moex_q3_005"
+    ],
+    "cited_chunk_ids": [
+      "moex_q3_007",
+      "moex_q3_007"
+    ],
+    "latency_seconds": 16.8,
+    "status": "ok"
+  },
+  {
+    "id": "q18",
+    "question": "На сколько изменился чистый процентный доход между Q2 и Q3 2025?",
+    "category": "comparison",
+    "answerable": true,
+    "expected_answer": "Снизился на 236,1 млн рублей (14 257,0 − 14 020,9).",
+    "generated_answer": "Чистый процентный доход снизился на 236,1 млн рублей (с 14 257,0 млн рублей во II квартале 2025 года до 14 020,9 млн рублей в III квартале 2025 года) [moex_q3_005].\n\nРасчет: 14 020,9 - 14 257,0 = -236,1 млн рублей [moex_q3_005].",
+    "retrieved_chunk_ids": [
+      "moex_q3_002",
+      "moex_q3_017",
+      "moex_q3_005",
+      "moex_q3_007",
+      "moex_q2_002"
+    ],
+    "cited_chunk_ids": [
+      "moex_q3_005",
+      "moex_q3_005"
+    ],
+    "latency_seconds": 14.37,
+    "status": "ok"
+  },
+  {
+    "id": "q19",
+    "question": "Какую чистую прибыль получила Московская биржа в Q4 2025?",
+    "category": "unsupported",
+    "answerable": false,
+    "expected_answer": "В предоставленных документах нет данных о Q4 2025.",
+    "generated_answer": "В предоставленных источниках недостаточно информации для ответа.",
+    "retrieved_chunk_ids": [
+      "moex_q2_004",
+      "moex_q1_004",
+      "moex_q2_019",
+      "moex_q1_019",
+      "moex_q3_001"
+    ],
+    "cited_chunk_ids": [],
+    "latency_seconds": 15.08,
+    "status": "ok"
+  },
+  {
+    "id": "q20",
+    "question": "Какими были операционные расходы Московской биржи в Q1 2026?",
+    "category": "unsupported",
+    "answerable": false,
+    "expected_answer": "В предоставленных документах нет данных о Q1 2026.",
+    "generated_answer": "В предоставленных источниках недостаточно информации для ответа.",
+    "retrieved_chunk_ids": [
+      "moex_q1_019",
+      "moex_q2_019",
+      "moex_q2_004",
+      "moex_q1_004",
+      "moex_q1_001"
+    ],
+    "cited_chunk_ids": [],
+    "latency_seconds": 15.21,
+    "status": "ok"
+  }
+]

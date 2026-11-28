@@ -1,0 +1,7 @@
+{
+  "model": "qwen/qwen3.8-27b",
+  "retrieval_method": "hybrid",
+  "k": 5,
+  "questions_file": "questions_test.json",
+  "date": "2026-11-28T20:59:11.095667"
+}
